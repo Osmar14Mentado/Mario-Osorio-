@@ -60,7 +60,9 @@ nav:
       - Visión por Computadora 101:
           - Práctica 5: "Segundo_Parcial/Visión por Computadora 101/Práctica5.md"
   - Tercer Parcial:
+      - Sesión 7 — Control PID 101: Tercer_Parcial/Práctica6.md
       - Sesión 8 — QR y ArUco: Tercer_Parcial/Práctica7.md
       - Proyecto final:
           - Programación: Tercer_Parcial/Proyecto_final/Programación_final.md
           - Chasis: Tercer_Parcial/Proyecto_final/Chasis_final.md
+          - Control: Tercer_Parcial/Proyecto_final/Control_final.md
